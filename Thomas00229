@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaPay Italia</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+    color: #222;
+}
+header {
+    background-color: #0A1F44;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+section {
+    padding: 40px;
+}
+h2 {
+    color: #0A1F44;
+}
+button {
+    background-color: #00A86B;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+footer {
+    background-color: #0A1F44;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>NovaPay Italia</h1>
+    <p>La banca digitale moderna per il tuo futuro finanziario.</p>
+    <button>Apri un conto</button>
+</header>
+
+<section>
+    <h2>Chi siamo</h2>
+    <p>NovaPay Italia è un istituto finanziario digitale con sede a Milano, progettato per offrire servizi bancari moderni, sicuri e accessibili.</p>
+</section>
+
+<section>
+    <h2>I nostri servizi</h2>
+    <ul>
+        <li>Conto corrente digitale</li>
+        <li>Carte di pagamento internazionali</li>
+        <li>Prestiti personali</li>
+        <li>Soluzioni di risparmio</li>
+        <li>Bonifici SEPA</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contatti</h2>
+    <p>Email: info@novapayitalia.it</p>
+    <p>Telefono: +39 02 0000 0000</p>
+</section>
+
+<footer>
+    © 2026 NovaPay Italia - Tutti i diritti riservati
+</footer>
+
+</body>
+</html>
